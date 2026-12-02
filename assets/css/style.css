@@ -162,3 +162,5 @@ font-size: 1.25rem;
 .vyhoda__text{
   color: var(--text-stredny);
 }
+
+/* box-sizing: border-box; */
