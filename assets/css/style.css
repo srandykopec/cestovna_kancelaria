@@ -133,10 +133,25 @@ h1,h2,h3{
 .vyhody{
   display: grid;
   grid-template-columns: 1fr;
+  gap: var(--medzera-m);
 }
 
 .vyhoda{
   background-color: var(--pozadie-biela)  ;
   padding: var(--medzera-m);
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.vyhoda:hover{
+  transform: translateY(-4px);
+}
+
+.vyhoda__nazov{
+  color: var(--primarna);
+
+}
+
+.vyhoda__text{
+  color: var(--text-stredny);
 }
