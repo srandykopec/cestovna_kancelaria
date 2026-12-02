@@ -47,6 +47,11 @@ h1,h2,h3{
   margin: 0;
 }
 
+.kontajner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--medzera-s);
+}
 
 /* ==================== HLAVIČKA ==================== */
 
@@ -121,12 +126,14 @@ h1,h2,h3{
 /*=========================HERO VYHODY
 =========================*/
 
-.dovody{
+.sekcia{
   background-color: var(--pozadie-svetla);
+  padding: var(--medzera-x) 0;
 }
 
-.dovody__nadpis{
-  text-align: center
+.sekcia__nadpis{
+  text-align: center;
+  padding-bottom: var(--medzera-x);
 }
 
 
@@ -149,7 +156,7 @@ h1,h2,h3{
 
 .vyhoda__nazov{
   color: var(--primarna);
-
+font-size: 1.25rem;
 }
 
 .vyhoda__text{
